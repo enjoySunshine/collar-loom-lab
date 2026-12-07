@@ -12,3 +12,4 @@ export * from './or.ts';
 export * from './flip.ts';
 export * from './medianFilter.ts';
 export * from './pixelate.ts';
+export * from './settleGrey.ts';

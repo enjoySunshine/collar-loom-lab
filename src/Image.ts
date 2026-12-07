@@ -48,6 +48,7 @@ import type {
   LevelOptions,
   MedianFilterOptions,
   PixelateOptions,
+  SettleGreyOptions,
 } from './filters/index.ts';
 import {
   blur,
@@ -64,6 +65,7 @@ import {
   pixelate,
   rawDirectConvolution,
   separableConvolution,
+  settleGrey,
 } from './filters/index.ts';
 import type {
   Point,
@@ -904,6 +906,10 @@ export class Image {
 
   public grey(options?: GreyOptions): Image {
     return grey(this, options);
+  }
+
+  public settleGrey(options?: SettleGreyOptions): Image {
+    return settleGrey(this, options);
   }
 
   public copyTo(target: Image, options: CopyToOptions<Image> = {}): Image {
